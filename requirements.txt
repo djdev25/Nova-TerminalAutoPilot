@@ -1,0 +1,8 @@
+google-generativeai>=0.8.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+rich>=13.0.0
+# Optional Voice Assistant dependencies
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
